@@ -9,6 +9,9 @@ Copy the romfs folder of the skin you want to to atmosphere/contents/0100633007D
 
 # Skin List
 -Little Radiance by HBKit
+
 -Winter by 树滚
+
 -Grimm Knight by 复印纸
+
 -Reaper Knight by Rarno_
